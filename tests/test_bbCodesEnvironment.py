@@ -1,3 +1,4 @@
+# %%
 """
 Table 1 from:
   "High-threshold and low-overhead fault-tolerant quantum memory"
@@ -429,7 +430,7 @@ def test_v2EnvPassesGymSpecCheck():
     from torchrl.envs.libs.gym import GymEnv
     from torchrl.envs.utils import check_env_specs
     base_env = GymEnv(
-        "qecc/bbcode-ldpc-v0",
+        "bbGym/bbcode-ldpc-v0",
         l=6, m=6,
         errorRange=TEST_ERROR_RANGE,
         minimumNumberOfLogicalQubits=6,
