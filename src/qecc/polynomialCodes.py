@@ -314,3 +314,4 @@ codes["Hz_756_16_34"] = Hz_756_16_34
 bbCodes["756_16_34"] = [Hx_756_16_34, Hz_756_16_34]
 
 
+##########   Codes from the paper Fault-Tolerant Quantum Computing with Trapped Ions: The Walking Cat Architecture https://arxiv.org/pdf/2604.19481
